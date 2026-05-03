@@ -75,7 +75,7 @@ export default function HUD() {
 
   return (
     <nav role="toolbar" aria-label="Game controls" style={{
-      height: isPhone ? 48 : 56,
+      height: isPhone ? 58 : 66,
       background: 'rgba(7, 7, 13, 0.92)',
       backdropFilter: 'blur(16px)',
       WebkitBackdropFilter: 'blur(16px)',
@@ -144,8 +144,8 @@ export default function HUD() {
               onClick={() => { setTargetTraffic(config.targetTraffic); }}
               style={{
                 padding: isPhone ? '5px 8px' : '5px 12px',
-                background: 'rgba(91,141,239,0.08)', color: 'var(--color-info)',
-                border: '1px solid rgba(91,141,239,0.25)', borderRadius: 6,
+                background: 'var(--color-info)', color: '#fff',
+                border: '1px solid var(--color-info)', borderRadius: 6,
                 fontWeight: 600, fontSize: isPhone ? 10 : 11,
                 cursor: 'pointer', transition: 'all 150ms',
                 display: 'flex', alignItems: 'center', gap: 5,

@@ -24,3 +24,7 @@ dist-ssr
 *.sw?
 *.png
 .playwright-mcp/
+
+docs
+*.md
+*.pdf
